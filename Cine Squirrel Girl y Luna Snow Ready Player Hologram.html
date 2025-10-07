@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineGema - Squirrel Girl y Luna Snow</title>
+    <style>
+        :root {
+            --primary-color: #6a0dad; /* Un morado vibrante */
+            --secondary-color: #f0e4ff; /* Un lavanda claro */
+            --text-color: #333;
+            --light-text-color: #fff;
+            --background-color: #f9f9f9;
+            --card-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        /* Header y Búsqueda */
+        header {
+            background: var(--primary-color);
+            color: var(--light-text-color);
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+
+        .search-bar input {
+            padding: 0.5rem;
+            border: 1px solid var(--secondary-color);
+            border-radius: 20px 0 0 20px;
+            outline: none;
+            border-right: none;
+        }
+
+        .search-bar button {
+            padding: 0.5rem 1rem;
+            border: 1px solid var(--secondary-color);
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            border-radius: 0 20px 20px 0;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* Tarjeta de la Película */
+        .movie-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: var(--card-shadow);
+            overflow: hidden;
+            margin-top: 2rem;
+            display: flex;
+            flex-direction: column;
+        }
+
+        @media (min-width: 768px) {
+            .movie-card {
+                flex-direction: row;
+            }
+        }
+
+        .movie-poster {
+            width: 100%;
+            max-width: 300px;
+            object-fit: cover;
+            align-self: center;
+        }
+
+        .movie-info {
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .movie-info h1 {
+            margin-top: 0;
+            color: var(--primary-color);
+        }
+
+        .movie-info p {
+            flex-grow: 1;
+        }
+
+        /* Horarios y Tickets */
+        .showtimes h2 {
+            border-top: 1px solid #eee;
+            padding-top: 1rem;
+            margin-top: 1rem;
+        }
+
+        .times-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 1rem;
+        }
+
+        .ticket-btn {
+            background-color: var(--primary-color);
+            color: var(--light-text-color);
+            border: none;
+            padding: 0.8rem 1rem;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            text-align: center;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        .ticket-btn:hover {
+            background-color: #8a2be2; /* Un morado más brillante */
+            transform: translateY(-2px);
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <div class="logo">CineGema</div>
+            <div class="search-bar">
+                <input type="text" placeholder="Buscar película..." aria-label="Buscar película">
+                <button type="button">Buscar</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="movie-card">
+            <img src="https://placehold.co/300x450/6a0dad/FFFFFF?text=Squirrel+Girl\n%26\nLuna+Snow" alt="Póster de la película Squirrel Girl y Luna Snow crean Ready Player Hologram" class="movie-poster">
+            <div class="movie-info">
+                <h1>Squirrel Girl y Luna Snow crean Ready Player Hologram</h1>
+                <p>La invencible Squirrel Girl y la estrella del K-Pop Luna Snow unen sus fuerzas en una aventura tecnológica sin precedentes. Cuando un fallo en el sistema amenaza con atrapar a todos en un holograma, deberán usar su ingenio y poderes para salvar el mundo digital y real. ¡Una comedia de acción llena de nueces, música y mucha programación!</p>
+                <div class="showtimes">
+                    <h2>Horarios para Hoy</h2>
+                    <div class="times-grid">
+                        <button class="ticket-btn">16:30</button>
+                        <button class="ticket-btn">18:45</button>
+                        <button class="ticket-btn">20:15</button>
+                        <button class="ticket-btn">22:00</button>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </main>
+
+</body>
+</html>
+
